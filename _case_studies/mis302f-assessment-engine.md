@@ -25,7 +25,7 @@ relevant_to: ["Building with AI"]
 requirements: [R2, R4, R5, R8, R9, R10]
 aied_strands: [assessment]
 why_learning: "Each question traces back to what was taught in a specific lecture, so the exam measures the course students actually had, not the course I planned."
-order: 3
+order: 4
 placeholder: false
 ---
 
