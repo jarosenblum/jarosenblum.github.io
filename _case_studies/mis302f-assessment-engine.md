@@ -1,4 +1,6 @@
 ---
+consulting_title: "Working through a similar assessment challenge?"
+consulting_body: "I’m available to help teams design AI-supported assessment workflows that connect course content, instructor review, and quality checks."
 title: "MIS 302F exam pipeline"
 summary: "A pipeline that turns my lecture transcripts into an exam blueprint, draft questions, audits, and a Canvas-ready export, with four stops for my review."
 audience: "My MIS 302F exams"
@@ -23,7 +25,7 @@ relevant_to: ["Building with AI"]
 requirements: [R2, R4, R5, R8, R9, R10]
 aied_strands: [assessment]
 why_learning: "Each question traces back to what was taught in a specific lecture, so the exam measures the course students actually had, not the course I planned."
-order: 6
+order: 3
 placeholder: false
 ---
 

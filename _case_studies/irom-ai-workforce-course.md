@@ -1,4 +1,6 @@
 ---
+consulting_title: "Preparing learners for AI-enabled work?"
+consulting_body: "I help teams connect AI literacy, workflow design, and human oversight with curriculum and workforce preparation."
 title: "AI, Orchestration and the Value Chain"
 summary: "The design for a new MIS course where students govern AI agents instead of writing code, built from five parallel research workstreams."
 audience: "MIS undergraduates entering the job market"
@@ -23,7 +25,7 @@ relevant_to: ["Turning strategy into learning sequences", "Changing course late"
 requirements: [R4, R8, R2, R3, R5]
 aied_strands: [workforce]
 why_learning: "Entry-level MIS roles increasingly ask graduates to configure and supervise AI tools, not build them from scratch. Grading students on governance decisions, rather than on code, puts the course's weight where that work actually is."
-order: 7
+order: 6
 placeholder: false
 ---
 
