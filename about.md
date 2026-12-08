@@ -7,8 +7,9 @@ I'm an Assistant Professor of Instruction in the McCombs School of Business's In
 
 <section class="consulting-panel" id="contact" aria-labelledby="contact-heading">
   <h2 id="contact-heading">Contact &amp; consulting</h2>
-  <p>I’m available for independent consulting on AI literacy, educator development, learning and assessment design, and thoughtful AI integration. Tell me about the challenge your team is working through.</p>
-  <p>Email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> or connect on <a href="https://www.linkedin.com/in/jasonrosenblumphd">LinkedIn</a>.</p>
+  <p>Interested in developing AI literacy across your workforce, supporting educators, or designing an AI-enabled learning experience? Let’s discuss your goals, audience, and context.</p>
+  <p><a class="button button--primary" href="{{ "/contact/" | relative_url }}">Discuss a project</a></p>
+  <p>Email <a href="mailto:{{ site.consulting_email }}">{{ site.consulting_email }}</a> or connect on <a href="https://www.linkedin.com/in/jasonrosenblumphd">LinkedIn</a>.</p>
   <a href="{{ '/approach/' | relative_url }}#services-heading">Explore how we can work together →</a>
 </section>
 
