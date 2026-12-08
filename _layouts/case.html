@@ -78,7 +78,7 @@ layout: default
       <section class="consulting-panel consulting-panel--case" aria-labelledby="case-consulting-heading">
         <h2 id="case-consulting-heading">{{ c.consulting_title }}</h2>
         <p>{{ c.consulting_body }}</p>
-        <a href="mailto:{{ site.contact_email }}?subject=Consulting%20inquiry">Discuss your project →</a>
+        <a href="{{ '/contact/' | relative_url }}">Discuss your project →</a>
       </section>
       {% endif %}
     </div>
