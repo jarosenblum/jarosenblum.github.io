@@ -12,7 +12,7 @@ permalink: /approach/
 
   <section class="consulting-services" aria-labelledby="services-heading">
     <h2 id="services-heading">How we can work together</h2>
-    <p class="measure">Independent consulting and professional learning for educational institutions and learning teams, shaped around your goals and context.</p>
+    <p class="measure">Independent consulting and professional learning for educators, workforce development programs, and organizational teams. Engagements begin with what people need to understand and do, then connect AI capabilities to their learning goals and work.</p>
     <div class="consulting-grid">
       {% for service in site.data.consulting %}
       <article class="consulting-card">
@@ -20,7 +20,7 @@ permalink: /approach/
         <p class="consulting-card__need">{{ service.need }}</p>
         <p>{{ service.support }}</p>
         <p class="consulting-card__example">Related work: <a href="{{ service.url | relative_url }}">{{ service.example }}</a></p>
-        <a class="consulting-card__contact" href="mailto:{{ site.contact_email }}?subject={{ service.title | uri_escape }}">Discuss {{ service.title | downcase }} →</a>
+        <a class="consulting-card__contact" href="{{ '/contact/' | relative_url }}?service={{ service.title | uri_escape }}">{{ service.contact_label }} →</a>
       </article>
       {% endfor %}
     </div>

@@ -26,7 +26,7 @@ relevant_to: ["Building with AI", "Turning strategy into learning sequences"]
 requirements: [R2, R4, R3, R5, R6]
 aied_strands: [ai-literacy, adoption]
 why_learning: "Researchers use a new tool responsibly when the rules are in front of them at the moment they need them, not in a policy page they read once. A teaching layer that links every step back to the official wording does that without rewriting the policy."
-order: 5
+order: 6
 placeholder: false
 ---
 

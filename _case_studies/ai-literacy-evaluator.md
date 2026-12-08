@@ -25,7 +25,7 @@ relevant_to: ["Building with AI"]
 requirements: [R2]
 aied_strands: [ai-literacy, assessment]
 why_learning: ""
-order: 2
+order: 3
 placeholder: false
 ---
 

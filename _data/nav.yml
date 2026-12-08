@@ -5,5 +5,5 @@
 - label: About
   url: /about/
 - label: Contact
-  url: /about/#contact
+  url: /contact/
   contact: true

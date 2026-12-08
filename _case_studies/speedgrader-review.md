@@ -26,7 +26,7 @@ relevant_to: ["Building with AI", "Building to think", "Reflective practice"]
 requirements: [R2, R7, R9, R8, R10]
 aied_strands: [assessment]
 why_learning: "Feedback is only useful if an instructor can see where it came from. Tying every recommendation to a passage the instructor can check, and keeping the grade decision with the instructor, is how I think AI belongs in assessment: as a draft that shows its evidence, not a verdict."
-order: 4
+order: 5
 placeholder: false
 ---
 

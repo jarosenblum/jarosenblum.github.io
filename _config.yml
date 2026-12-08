@@ -1,15 +1,16 @@
 # Site configuration — user site, served from the main branch root (D1, D2).
 title: Jason Rosenblum
-description: AI and education portfolio
+description: AI literacy, workforce development, and learning design consulting
 # Link previews (see _layouts/default.html)
 social_image: "/assets/social-card.png"
 social_image_alt: "Jason Rosenblum, AI and education portfolio: I design learning experiences and build the AI tools behind them, for instructors, researchers, and students. Three screenshots from the work."
-social_description: "I design learning experiences and build the AI tools behind them, for instructors, researchers, and students."
+social_description: "I help educational institutions and organizations build AI literacy, develop their people, and integrate AI into teaching and work."
 url: "https://jarosenblum.github.io"
 baseurl: ""
 lang: en
 # Address used by "Request a key" buttons (owner-confirmed 2026-10-28).
 contact_email: "jarosenblum@gmail.com"
+consulting_email: "jason@jasonrosenblum.com"
 # Pre-launch switch. While false, every page carries <meta name="robots"
 # content="noindex"> so search engines skip test builds. Set true at P5.
 launched: true
