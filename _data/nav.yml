@@ -4,3 +4,6 @@
   url: /approach/
 - label: About
   url: /about/
+- label: Contact
+  url: /about/#contact
+  contact: true
