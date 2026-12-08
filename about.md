@@ -5,6 +5,13 @@ permalink: /about/
 
 I'm an Assistant Professor of Instruction in the McCombs School of Business's Information, Risk and Operations Management department at the University of Texas at Austin. From 2019 to 2025 I taught in Learning Technologies and coordinated the LEAD Certificate. I'm Co-Editor-in-Chief of *Artificial Intelligence in Education* (Emerald Publishing).
 
+<section class="consulting-panel" id="contact" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact &amp; consulting</h2>
+  <p>I’m available for independent consulting on AI literacy, educator development, learning and assessment design, and thoughtful AI integration. Tell me about the challenge your team is working through.</p>
+  <p>Email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> or connect on <a href="https://www.linkedin.com/in/jasonrosenblumphd">LinkedIn</a>.</p>
+  <a href="{{ '/approach/' | relative_url }}#services-heading">Explore how we can work together →</a>
+</section>
+
 ## Roles
 
 <table class="data-table data-table--stack" role="table">
@@ -33,7 +40,3 @@ I'm an Assistant Professor of Instruction in the McCombs School of Business's In
 - Ph.D., Curriculum and Instruction (Learning Technologies), The University of Texas at Austin, 2014
 - M.S., Computer Education and Cognitive Systems, University of North Texas, 1994
 - B.S., Microbiology, Texas A&M University, 1992
-
-## Contact
-
-Email [jarosenblum@gmail.com](mailto:jarosenblum@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/jasonrosenblumphd).

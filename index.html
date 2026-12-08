@@ -7,6 +7,17 @@ title: Home
   <h1 id="hero-heading" class="hero__name">{{ site.title }}</h1>
   <p class="hero__lede">I design learning experiences and build the AI tools behind them, for instructors, researchers, and students.</p>
 
+  <p class="hero__credentials">Assistant Professor of Instruction, McCombs IROM, UT Austin · Co-Editor-in-Chief, <em>Artificial Intelligence in Education</em></p>
+  <section class="consulting-panel" aria-labelledby="consulting-heading">
+    <h2 id="consulting-heading">Consulting &amp; professional learning</h2>
+    <p class="measure">I work with educational institutions and learning teams on AI literacy, educator development, and thoughtful AI integration. I help connect learning goals with instructional design, practical tools, and ways to evaluate their effects on teaching and learning.</p>
+    <p class="consulting-note">Available for independent consulting engagements.</p>
+    <div class="actions">
+      <a class="button button--primary" href="mailto:{{ site.contact_email }}?subject=Consulting%20inquiry">Discuss a project</a>
+      <a href="#selected-heading">Explore selected work</a>
+    </div>
+  </section>
+
   <ul class="contact-sheet" tabindex="0" aria-label="Screens from the work">
     {%- for c in cases limit: 5 %}
     {%- assign first = c.screenshots | first %}
