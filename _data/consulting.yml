@@ -1,15 +1,24 @@
+- title: AI literacy and workforce development
+  need: Help employees and teams use AI with informed judgment.
+  support: Workshops and learning programs connect AI fundamentals to role-specific tasks, verification practices, and decisions about when human expertise is essential. The aim is to build capability people can apply as their work changes.
+  example: AI, Orchestration and the Value Chain
+  url: /work/irom-ai-workforce-course/
+  contact_label: Discuss workforce AI literacy
 - title: Educator development
-  need: Help your educators move from experimenting with AI to making informed instructional decisions.
-  support: Workshops and coaching connect AI use to participants’ teaching problems, with opportunities to apply, examine, and refine their practice.
+  need: Help educators make informed decisions about AI in teaching.
+  support: Workshops and coaching connect AI use to educational philosophy, instructional goals, and student needs, with opportunities to apply, examine, and refine practice.
   example: StatWiseAI professional learning tutorial
   url: /work/statwiseai/
+  contact_label: Discuss educator development
 - title: Learning and assessment design
-  need: Build AI literacy and critical inquiry into your curriculum and assessments.
-  support: I help design learning activities, scaffolds, and assessments that develop judgment and learner independence, with clear expectations for AI use.
+  need: Design learning that develops critical inquiry and independent judgment.
+  support: I help create courses, professional learning, activities, and assessments that build AI literacy and make learning visible—in educational and workplace settings.
   example: UGS 302 Generative AI Literacy
   url: /work/ugs-302-course-system/
+  contact_label: Discuss learning and assessment design
 - title: AI integration and evaluation
-  need: Turn a promising AI use case into a practical workflow your team can review and improve.
-  support: I help design AI workflows and learning tools, establish human review, and identify evidence to evaluate their effects on teaching and learning.
+  need: Connect AI tools to practical workflows and meaningful outcomes.
+  support: I help teams identify appropriate uses, design workflows with human review, and establish ways to evaluate quality, effort, and effects on learning and work.
   example: MIS 302F assessment pipeline
   url: /work/mis302f-assessment-engine/
+  contact_label: Discuss AI integration and evaluation
