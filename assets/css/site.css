@@ -464,5 +464,17 @@ main:focus { outline: none; }
 .footer-contact p { margin-bottom: 0; }
 .consulting-panel a, .consulting-card a { overflow-wrap: anywhere; }
 #selected-heading, #services-heading { scroll-margin-top: 1.5rem; }
-@media (min-width: 64rem) { .consulting-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 48rem) { .consulting-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 39.99rem) { .site-nav { gap: 0.65rem; } .consulting-card { padding: 1.25rem; } }
+
+/* Consulting intake: native validation and a regular POST, no mail app needed. */
+.intake-form { display: grid; gap: 1.25rem; margin-block: 2rem; }
+.intake-form label { display: block; font-weight: 600; margin-bottom: 0.4rem; }
+.intake-form input:not([type="hidden"]), .intake-form select, .intake-form textarea { box-sizing: border-box; width: 100%; min-width: 0; padding: 0.75rem; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--ink-2); border-radius: 3px; }
+.intake-form textarea { resize: vertical; }
+.intake-form__row { display: grid; gap: 1.25rem; }
+.intake-form__hint { font-size: 1rem; color: var(--ink-2); margin: 0 0 0.5rem; }
+.intake-form .intake-honeypot { display: none; }
+.intake-form button { justify-self: start; cursor: pointer; font: inherit; }
+.intake-alternative { overflow-wrap: anywhere; }
+@media (min-width: 48rem) { .intake-form__row { grid-template-columns: 1fr 1fr; } }
