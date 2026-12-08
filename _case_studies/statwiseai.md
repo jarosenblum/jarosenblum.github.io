@@ -1,4 +1,6 @@
 ---
+consulting_title: "Planning professional learning for your team?"
+consulting_body: "I help translate AI guidance into practical learning experiences grounded in the decisions people make in their work."
 title: "StatWiseAI tutorial"
 summary: "A prototype that turns a nine-page responsible-AI tutorial for researchers into short modules with decision trees, prompt builders, and checklists."
 audience: "Researchers learning to use StatWiseAI for data analysis"

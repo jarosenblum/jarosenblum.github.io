@@ -4,7 +4,7 @@
     <nav aria-label="Main">
       <ul class="site-nav">
         {% for item in site.data.nav %}
-        <li><a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        <li><a{% if item.contact %} class="site-nav__contact"{% endif %} href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
         {% endfor %}
       </ul>
     </nav>

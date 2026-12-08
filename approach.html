@@ -10,6 +10,22 @@ permalink: /approach/
     <p>The builds on this site grow out of that work. I use AI tools to make the things I would otherwise only describe, then hold them to the questions I ask as a researcher: who is this for, what evidence supports it, and where does human judgment stay in charge.</p>
   </div>
 
+  <section class="consulting-services" aria-labelledby="services-heading">
+    <h2 id="services-heading">How we can work together</h2>
+    <p class="measure">Independent consulting and professional learning for educational institutions and learning teams, shaped around your goals and context.</p>
+    <div class="consulting-grid">
+      {% for service in site.data.consulting %}
+      <article class="consulting-card">
+        <h3>{{ service.title }}</h3>
+        <p class="consulting-card__need">{{ service.need }}</p>
+        <p>{{ service.support }}</p>
+        <p class="consulting-card__example">Related work: <a href="{{ service.url | relative_url }}">{{ service.example }}</a></p>
+        <a class="consulting-card__contact" href="mailto:{{ site.contact_email }}?subject={{ service.title | uri_escape }}">Discuss {{ service.title | downcase }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
   {%- assign cases = site.case_studies | sort: "order" -%}
   {%- assign all_earlier = site.data.design_before_ai | concat: site.data.early_builds -%}
   {%- for s in site.data.strands %}

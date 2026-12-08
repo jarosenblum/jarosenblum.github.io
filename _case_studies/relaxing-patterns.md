@@ -25,7 +25,7 @@ relevant_to: ["Multimodal design", "Building with AI", "Changing course late"]
 requirements: [R2, R7, R8]
 aied_strands: [game-based]
 why_learning: "Calm is a design problem across several senses at once: what a touch does, what you hear next, how fast things move, and when the app says something. The same questions run through learning design: pacing, feedback that responds to what a person does, and no pressure to perform."
-order: 3
+order: 7
 placeholder: false
 ---
 

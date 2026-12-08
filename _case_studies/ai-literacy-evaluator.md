@@ -1,4 +1,6 @@
 ---
+consulting_title: "Designing support for critical inquiry?"
+consulting_body: "I help teams design AI-supported learning activities that ask learners to explain, evaluate, and refine their understanding."
 title: "AI Literacy Evaluator"
 summary: "A web app where a learner writes what they understand about AI, gets it evaluated, and refines it through follow-up questions."
 audience: ""
@@ -23,7 +25,7 @@ relevant_to: ["Building with AI"]
 requirements: [R2]
 aied_strands: [ai-literacy, assessment]
 why_learning: ""
-order: 4
+order: 2
 placeholder: false
 ---
 
