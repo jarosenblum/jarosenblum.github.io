@@ -5,9 +5,9 @@
 {%- endcomment -%}
 {%- assign shots = include.case.screenshots -%}
 <section class="gallery" aria-labelledby="gallery-heading">
-  <h2 id="gallery-heading">Screens</h2>
+  <h2 id="gallery-heading">Screens and system evidence</h2>
   {%- if shots and shots.size > 0 %}
-  <div class="gallery__track" tabindex="0" role="group" aria-label="Screenshots">
+  <div class="gallery__track" tabindex="0" role="group" aria-label="Project screenshots and diagrams">
     {%- for s in shots %}
     <figure class="shot">
       {%- if s.src and s.src != "" and s.alt and s.alt != "" %}
