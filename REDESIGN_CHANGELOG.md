@@ -33,3 +33,10 @@ Review branch: `redesign/ai-strategy-2026-12`
 Review the preview at 320, 375, 768, 1024, and 1440 px, including portrait crop, keyboard menu, forms, galleries, and long pages. Run browser accessibility/performance checks and GitHub Pages build. Confirm portrait appearance and public-facing copy. Merge/deploy only after the preview review is accepted.
 
 The optional custom domain, additional CV/publication assets, new speaking recordings, and measured outcomes remain conditional additions; no placeholders were published for these.
+
+## StatWiseAI publication hold — December 14, 2026
+- Replaced the detailed case with a brief researcher-learning mention, preserving its URL.
+- Removed its gallery, technical metadata, thumbnail and walkthrough badge.
+- Excluded StatWiseAI screenshot assets from generated website output. Existing Git history is unchanged.
+- Added a restricted publication-hold validation path; ordinary cases still require 3–5 screenshots.
+- Detailed source and four screenshots preserved privately in the saved release archive. NeedIQ remains pending permission.

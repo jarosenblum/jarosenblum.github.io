@@ -38,6 +38,7 @@ defaults:
       layout: page
 
 exclude:
+  - assets/snapshots/statwiseai/
   - README.md
   - REDESIGN_CHANGELOG.md
   - scripts/
