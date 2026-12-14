@@ -1,12 +1,13 @@
 ---
 layout: default
-title: Discuss a project
+title: Contact
+summary: Discuss AI literacy, workflow design, learning and assessment, advisory work, or a speaking engagement.
 permalink: /contact/
 ---
 <div class="wrap page-top">
   <div class="measure">
-    <h1>Discuss a project</h1>
-    <p>Tell me what you’re working toward—building workforce AI literacy, supporting educators, designing learning, or integrating AI into your team’s work.</p>
+    <h1>Let’s discuss your goals.</h1>
+    <p>Whether you are developing workforce AI literacy, exploring AI-enabled workflows, planning professional learning, or seeking a speaker, I welcome the opportunity to discuss your needs.</p>
     <p>A short description is enough to start. Fields marked “required” are needed to send your inquiry.</p>
     <form class="intake-form" action="https://formsubmit.co/414ec71b3ecb70e19e8b0c281560e595" method="POST">
       <input type="hidden" name="_subject" value="New consulting inquiry — Jason Rosenblum portfolio">
@@ -22,6 +23,9 @@ permalink: /contact/
         <select id="inquiry-service" name="service" required>
           <option value="">Select an area</option>
           {% for service in site.data.consulting %}<option value="{{ service.title | escape }}">{{ service.title }}</option>{% endfor %}
+          <option value="Speaking and workshops">Speaking and workshops</option>
+          <option value="Strategic advisory">Strategic advisory</option>
+          <option value="Other professional inquiries">Other professional inquiries</option>
           <option value="Exploring possibilities">Exploring possibilities / more than one area</option>
         </select>
       </div>
@@ -30,6 +34,7 @@ permalink: /contact/
       <p class="intake-form__hint">Your inquiry is processed by <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a> and emailed to me so I can respond. Please leave out confidential or sensitive information.</p>
       <button class="button button--primary" type="submit">Send inquiry</button>
     </form>
+    <p>Connect on <a href="https://www.linkedin.com/in/jasonrosenblumphd/">LinkedIn</a>.</p>
     <p class="intake-alternative">Prefer email, or having trouble with the form? Write to <a href="mailto:{{ site.consulting_email }}">{{ site.consulting_email }}</a>.</p>
   </div>
 </div>

@@ -1,11 +1,14 @@
 ---
 layout: default
-title: Approach
+title: Expertise
+seo_title: AI Literacy, Orchestration and Consulting — Jason Rosenblum
+summary: Independent consulting in AI literacy, workflow design, evaluation, learning design, and responsible adoption.
 permalink: /approach/
 ---
 <div class="wrap page-top">
   <div class="measure">
-    <h1>Approach</h1>
+    <p class="eyebrow">Expertise &amp; consulting</p><h1>Human-centered strategy for AI-enabled learning and work.</h1>
+    <p>Successful AI adoption requires people who understand its capabilities and limitations, workflows designed around meaningful tasks, and governance practices that keep human judgment and accountability central.</p>
     <p>I've designed learning with technology since 1995: first as an instructional designer working with faculty, then as a faculty member teaching instructional systems design, game-based learning, and learning technologies. I hold a Ph.D. in Curriculum and Instruction (Learning Technologies) from UT Austin. From 2019 to 2025 I coordinated the LEAD Certificate; today I teach in McCombs' IROM department and in UT's signature course program, and co-edit <em>Artificial Intelligence in Education</em>.</p>
     <p>The builds on this site grow out of that work. I use AI tools to make the things I would otherwise only describe, then hold them to the questions I ask as a researcher: who is this for, what evidence supports it, and where does human judgment stay in charge.</p>
   </div>
@@ -15,10 +18,11 @@ permalink: /approach/
     <p class="measure">Independent consulting and professional learning for educators, workforce development programs, and organizational teams. Engagements begin with what people need to understand and do, then connect AI capabilities to their learning goals and work.</p>
     <div class="consulting-grid">
       {% for service in site.data.consulting %}
-      <article class="consulting-card">
+      <article class="consulting-card" id="{{ service.id }}">
         <h3>{{ service.title }}</h3>
         <p class="consulting-card__need">{{ service.need }}</p>
         <p>{{ service.support }}</p>
+        <p><strong>Potential deliverables</strong></p><ul class="deliverables">{% for item in service.deliverables %}<li>{{ item }}</li>{% endfor %}</ul>
         <p class="consulting-card__example">Related work: <a href="{{ service.url | relative_url }}">{{ service.example }}</a></p>
         <a class="consulting-card__contact" href="{{ '/contact/' | relative_url }}?service={{ service.title | uri_escape }}">{{ service.contact_label }} →</a>
       </article>
@@ -26,6 +30,21 @@ permalink: /approach/
     </div>
   </section>
 
+  <section aria-labelledby="method-heading"><h2 id="method-heading">How I approach an engagement</h2>
+    <ol class="methodology">
+      <li><strong>Understand.</strong> Establish objectives, stakeholders, constraints, and the decisions that matter.</li>
+      <li><strong>Assess.</strong> Examine feasibility, alternatives, and the evidence for using AI.</li>
+      <li><strong>Design.</strong> Develop the strategy, learning experience, workflow, or prototype.</li>
+      <li><strong>Validate.</strong> Check quality, oversight, and effectiveness against explicit criteria.</li>
+      <li><strong>Refine.</strong> Use feedback and evidence to improve the result.</li>
+    </ol>
+  </section>
+  <section aria-labelledby="advisory-heading"><h2 id="advisory-heading">Independent architectural and learning analysis</h2>
+    {% include fastutor.html %}
+    <p class="section-link"><a href="{{ '/contact/' | relative_url }}?service=Strategic%20advisory">Discuss an advisory engagement →</a></p>
+  </section>
+  <h2 id="research-heading">Research foundations</h2>
+  <p class="measure">My services draw on research in AI literacy, workforce preparation, assessment, game-based learning, and technology adoption.</p>
   {%- assign cases = site.case_studies | sort: "order" -%}
   {%- assign all_earlier = site.data.design_before_ai | concat: site.data.early_builds -%}
   {%- for s in site.data.strands %}
