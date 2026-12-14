@@ -16,6 +16,12 @@ Rosenblum serves as Co-Editor-in-Chief of *Artificial Intelligence in Education*
 
 His independent advisory work includes a multipage assessment for [FasTutor](https://www.fastutorai.com/) spanning learning and AI architectural dimensions. [Read the engagement summary]({{ '/work/#fastutor' | relative_url }}).
 
+## Advisor — NeedIQ
+
+Rosenblum serves as an advisor to [NeedIQ](https://www.neediq.ai/), providing feedback on product applicability, usability, and product innovation.
+
+NeedIQ describes its offering as a product-market decision system that combines AI, structured methods, and customer and market evidence to help teams assess customer demand, product value, and business viability. Its tools support idea screening, deeper opportunity assessment, and ongoing prioritization, with people retaining final decision-making authority.
+
 <section class="consulting-panel" id="contact" aria-labelledby="contact-heading">
   <h2 id="contact-heading">Contact &amp; consulting</h2>
   <p>Interested in developing AI literacy across your workforce, designing AI-enabled workflows, supporting educators, or evaluating an AI system? Let’s discuss your goals, audience, and context.</p>
@@ -52,3 +58,4 @@ His independent advisory work includes a multipage assessment for [FasTutor](htt
 - Ph.D., Curriculum and Instruction (Learning Technologies), The University of Texas at Austin, 2014
 - M.S., Computer Education and Cognitive Systems, University of North Texas, 1994
 - B.S., Microbiology, Texas A&M University, 1992
+
