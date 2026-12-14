@@ -1,7 +1,14 @@
 ---
+category: AI systems and orchestration
+display_status: Applied workflow
+capabilities: [Source traceability, Human oversight, Assessment]
+consulting_service: AI architecture and workflow design
+featured: true
 consulting_title: "Working through a similar assessment challenge?"
 consulting_body: "I’m available to help teams design AI-supported assessment workflows that connect course content, instructor review, and quality checks."
-title: "MIS 302F exam pipeline"
+title: "MIS 302F Assessment Engine"
+original_name: "MIS 302F exam pipeline"
+short_title: "the assessment engine"
 summary: "A pipeline that turns my lecture transcripts into an exam blueprint, draft questions, audits, and a Canvas-ready export, with four stops for my review."
 audience: "My MIS 302F exams"
 status: "in use"
@@ -25,7 +32,7 @@ relevant_to: ["Building with AI"]
 requirements: [R2, R4, R5, R8, R9, R10]
 aied_strands: [assessment]
 why_learning: "Each question traces back to what was taught in a specific lecture, so the exam measures the course students actually had, not the course I planned."
-order: 4
+order: 3
 placeholder: false
 ---
 
@@ -40,3 +47,11 @@ It generated 640 exam questions in Spring 2026, run on a different machine, and 
 The work is split by the kind of judgment it needs. Python handles everything deterministic: counting, schema checks, checksums, and packaging. Claude Cowork handles the semantic work: classifying content, drafting questions, and evaluating evidence. The pipeline stops at four points for my review: flagged transcript segments, flagged topics, the blueprint (which only I can approve), and any blocking audit finding. No stage can run until the one before it has finished.
 
 The build started from written rules for each stage, data schemas for each hand-off, test cases, and fictional sample data to test against. The Python implementation was generated on June 3, 2026, and three follow-up releases tightened the schemas, test specifications, and sample data.
+
+## Evidence and limitations
+
+The production counts above describe questions generated, not a measure of question validity or student learning. The original eight-stage architecture and four instructor checkpoints remain the governing system description. The public diagrams omit real exam content.
+
+## Transferable capabilities
+
+Source traceability, deterministic validation, human approval gates, and operational export provide a pattern for other structured knowledge workflows. Each new context requires its own quality criteria and validation.

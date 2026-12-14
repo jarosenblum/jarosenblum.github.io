@@ -1,4 +1,9 @@
 ---
+category: AI literacy and workforce readiness
+display_status: Curriculum design prototype
+capabilities: [Orchestration, Workforce readiness, Governance]
+consulting_service: AI literacy and workforce development
+featured: true
 consulting_title: "Preparing learners for AI-enabled work?"
 consulting_body: "I help teams connect AI literacy, workflow design, and human oversight with curriculum and workforce preparation."
 title: "AI, Orchestration and the Value Chain"
@@ -25,7 +30,7 @@ relevant_to: ["Turning strategy into learning sequences", "Changing course late"
 requirements: [R4, R8, R2, R3, R5]
 aied_strands: [workforce]
 why_learning: "Entry-level MIS roles increasingly ask graduates to configure and supervise AI tools, not build them from scratch. Grading students on governance decisions, rather than on code, puts the course's weight where that work actually is."
-order: 2
+order: 1
 placeholder: false
 ---
 
@@ -40,3 +45,11 @@ In one sample unit, students take over an AI agent that migrates spreadsheet loo
 Each research finding carries an evidence tier: verified primary source, vendor self-report, or trade press. That way the course design can tell strong evidence from weak.
 
 Midway through, the course was renamed and restructured, moving from one open project to three fixed technology cases. The design documents keep the superseded versions instead of deleting them, so each decision can be traced.
+
+## Evidence and limitations
+
+The evidence here is a curriculum design prototype: a course structure, an orchestration model with seven reusable skills, and a worked spreadsheet migration example. It demonstrates design decisions and planned evaluation activities. It does not establish a completed commercial deployment, student participation, or measured learning outcomes.
+
+## Transferable capabilities
+
+Workflow decomposition, evidence classification, explicit review gates, and assessment of governance decisions can inform workforce development programs. Any transfer requires adaptation to the audience and operational context.

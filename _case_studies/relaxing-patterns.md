@@ -1,4 +1,9 @@
 ---
+category: Learning technology and experience design
+display_status: Live application
+capabilities: [Interaction design, Human-centered experience]
+consulting_service: Learning and assessment design
+featured: false
 title: "Relaxing Patterns"
 summary: "A mindfulness app for iPhone and iPad that combines touch, ambient audio, animation, and paced reflective prompts into one calm, open-ended session."
 audience: "Anyone who wants a few quiet minutes away from the endless scroll"
@@ -25,7 +30,7 @@ relevant_to: ["Multimodal design", "Building with AI", "Changing course late"]
 requirements: [R2, R7, R8]
 aied_strands: [game-based]
 why_learning: "Calm is a design problem across several senses at once: what a touch does, what you hear next, how fast things move, and when the app says something. The same questions run through learning design: pacing, feedback that responds to what a person does, and no pressure to perform."
-order: 7
+order: 8
 placeholder: false
 ---
 

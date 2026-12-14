@@ -1,4 +1,9 @@
 ---
+category: AI literacy and workforce readiness
+display_status: Live beta
+capabilities: [AI literacy, Evaluation]
+consulting_service: AI evaluation and responsible adoption
+featured: false
 consulting_title: "Designing support for critical inquiry?"
 consulting_body: "I help teams design AI-supported learning activities that ask learners to explain, evaluate, and refine their understanding."
 title: "AI Literacy Evaluator"
@@ -25,7 +30,7 @@ relevant_to: ["Building with AI"]
 requirements: [R2]
 aied_strands: [ai-literacy, assessment]
 why_learning: ""
-order: 3
+order: 5
 placeholder: false
 ---
 

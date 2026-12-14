@@ -1,4 +1,9 @@
 ---
+category: AI systems and orchestration
+display_status: Pilot application / download
+capabilities: [Rubric review, Evidence, Instructor judgment]
+consulting_service: AI architecture and workflow design
+featured: true
 consulting_title: "Rethinking assessment feedback?"
 consulting_body: "I help teams explore AI-supported feedback workflows with clear review steps and instructor responsibility for assessment decisions."
 title: "SpeedGrader Rubric Review"
@@ -26,7 +31,7 @@ relevant_to: ["Building with AI", "Building to think", "Reflective practice"]
 requirements: [R2, R7, R9, R8, R10]
 aied_strands: [assessment]
 why_learning: "Feedback is only useful if an instructor can see where it came from. Tying every recommendation to a passage the instructor can check, and keeping the grade decision with the instructor, is how I think AI belongs in assessment: as a draft that shows its evidence, not a verdict."
-order: 5
+order: 4
 placeholder: false
 ---
 
@@ -54,3 +59,11 @@ I also audited it on real work. A line-by-line check of two of its evaluations f
 - Show the instructor exactly which word a name redaction replaced.
 - Add a way to change a saved API key from inside the app.
 - Build the second track, which packages course pages and quizzes for import into Canvas. It's designed but not yet built.
+
+## Evidence and limitations
+
+The application, downloadable build, and fictional evaluation example document implemented functionality. They do not establish measured grading accuracy, time savings, or fairness. Instructor review remains necessary before using suggested feedback or judgments.
+
+## Transferable capabilities
+
+Evidence-linked review, structured rubric interpretation, and explicit human oversight can inform other professional review workflows, subject to validation in the intended context.

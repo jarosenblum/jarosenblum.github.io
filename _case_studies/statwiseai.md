@@ -1,4 +1,9 @@
 ---
+category: AI literacy and workforce readiness
+display_status: Prototype
+capabilities: [Professional learning, Responsible AI]
+consulting_service: Educator development
+featured: false
 consulting_title: "Planning professional learning for your team?"
 consulting_body: "I help translate AI guidance into practical learning experiences grounded in the decisions people make in their work."
 title: "StatWiseAI tutorial"
@@ -26,7 +31,7 @@ relevant_to: ["Building with AI", "Turning strategy into learning sequences"]
 requirements: [R2, R4, R3, R5, R6]
 aied_strands: [ai-literacy, adoption]
 why_learning: "Researchers use a new tool responsibly when the rules are in front of them at the moment they need them, not in a policy page they read once. A teaching layer that links every step back to the official wording does that without rewriting the policy."
-order: 6
+order: 7
 placeholder: false
 ---
 
