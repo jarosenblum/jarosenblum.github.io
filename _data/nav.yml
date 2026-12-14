@@ -1,7 +1,9 @@
-- label: Work
-  url: /work/
-- label: Approach
+- label: Expertise
   url: /approach/
+- label: Selected Work
+  url: /work/
+- label: Insights
+  url: /insights/
 - label: About
   url: /about/
 - label: Contact

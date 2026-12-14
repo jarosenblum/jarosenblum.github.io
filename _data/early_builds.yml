@@ -29,8 +29,9 @@
 - name: SQL Coach
   strands: [assessment]
   date: "March 2026"
-  note: "An AI-supported SQL tutor (React and Python), in production for all 900 MIS 302F students since Spring 2026. Its mastery-gated progression means students can't move on without core mastery; hints fade question by question, following a written scaffolding plan, and each session reports concept scores."
+  note: "Now featured as a standalone case: an AI-supported SQL tutor with mastery-gated progression, scaffolded hints, and concept reports."
   links:
+    - { label: "Read the SQL Coach case", url: "/work/sql-coach/" }
     - { label: "View the code", url: "https://github.com/jarosenblum/sql-coach-app" }
   screenshot: "/assets/snapshots/early/sql-coach.png"
   alt: "A SQL Coach session report from a developer test run: scores for eleven questions and the questions that improved across attempts."
