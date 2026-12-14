@@ -1,21 +1,27 @@
 ---
 layout: default
-title: Work
+title: Selected Work
+seo_title: Applied AI Systems and Learning Design Portfolio — Jason Rosenblum
+summary: Selected AI systems, workforce learning, assessment workflows, and independent architectural advisory work.
 permalink: /work/
 ---
 {%- assign cases = site.case_studies | sort: "order" -%}
 <div class="wrap page-top">
-  <h1>Work</h1>
-  <p class="measure">Every case has screenshots. <strong>Live</strong> means you can open it now. <strong>Walkthrough</strong> means it's private or needs setup, so the screenshots and description show how it works. <strong>Excerpt</strong> means I'm sharing parts of a larger system. <strong>Download</strong> means you can install it.</p>
+  <p class="eyebrow">Selected work</p><h1>Practical systems. Visible judgment.</h1>
+  <p class="measure">Application cases include screenshots and system evidence. <strong>Live</strong> means you can open it now. <strong>Walkthrough</strong> means it's private or needs setup, so the screenshots and description show how it works. <strong>Excerpt</strong> means I'm sharing parts of a larger system. <strong>Download</strong> means you can install it.</p>
 
-  <section aria-labelledby="cases-heading">
-    <h2 id="cases-heading">Case studies</h2>
-    <ul class="case-list">
-      {%- for c in cases %}
-      {% include case-row.html case=c %}
-      {%- endfor %}
-    </ul>
+  <section class="work-group" aria-labelledby="featured-heading">
+    <h2 id="featured-heading">Featured projects</h2>
+    <div class="project-grid">{% for c in cases %}{% if c.featured %}{% include featured-card.html case=c %}{% endif %}{% endfor %}</div>
   </section>
+  <section class="work-group" aria-labelledby="advisory-heading"><h2 id="advisory-heading">Independent advisory work</h2>{% include fastutor.html %}</section>
+  {% assign categories = 'AI systems and orchestration|AI literacy and workforce readiness|Learning technology and experience design' | split: '|' %}
+  <h2 id="cases-heading">Explore by capability</h2>
+  {% for category in categories %}
+  <section class="work-group" aria-labelledby="category-{{ forloop.index }}"><h3 id="category-{{ forloop.index }}">{{ category }}</h3>
+    <ul class="case-list">{% for c in cases %}{% if c.category == category %}{% include case-row.html case=c %}{% endif %}{% endfor %}</ul>
+  </section>
+  {% endfor %}
 
   <section class="early" aria-labelledby="early-ai-heading">
     <h2 id="early-ai-heading">Early AI builds, 2025–2026</h2>

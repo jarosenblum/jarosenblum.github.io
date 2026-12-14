@@ -1,54 +1,43 @@
 ---
 layout: default
 title: Home
+seo_title: Jason Rosenblum, Ph.D. — Human-Centered AI Strategy and Systems Design
+summary: Human-centered AI strategy, systems design, and education. Build AI literacy, design intelligent workflows, and integrate AI responsibly into learning and work.
 ---
-{%- assign cases = site.case_studies | sort: "order" -%}
+{% assign cases = site.case_studies | sort: 'order' %}
 <section class="hero wrap" aria-labelledby="hero-heading">
-  <h1 id="hero-heading" class="hero__name">{{ site.title }}</h1>
-  <p class="hero__lede">I help people build AI literacy and apply it to learning and work, through learning design, practical tools, and human judgment.</p>
-
-  <p class="hero__credentials">Assistant Professor of Instruction, McCombs IROM, UT Austin · Co-Editor-in-Chief, <em>Artificial Intelligence in Education</em></p>
-  <section class="consulting-panel" aria-labelledby="consulting-heading">
-    <h2 id="consulting-heading">AI literacy, workforce development, and learning design</h2>
-    <p class="measure">I help educational institutions and organizations build AI literacy, develop their people, and integrate AI into teaching and work. My consulting connects practical AI use with critical inquiry, human judgment, and evaluation.</p>
-    <p class="consulting-note">Available for independent consulting engagements.</p>
-    <div class="actions">
-      <a class="button button--primary" href="{{ '/contact/' | relative_url }}">Discuss a project</a>
-      <a href="#selected-heading">Explore selected work</a>
-    </div>
-  </section>
-
-  <ul class="contact-sheet" tabindex="0" aria-label="Screens from the work">
-    {%- for c in cases limit: 5 %}
-    {%- assign first = c.screenshots | first %}
-    <li class="contact-sheet__frame">
-      <a href="{{ c.url | relative_url }}">
-        {%- if first and first.src and first.src != "" %}
-        <img src="{{ first.src | relative_url }}" alt="{{ first.alt }}" width="640" height="400">
-        {%- else %}
-        <span class="thumb-missing">Screenshot pending</span>
-        {%- endif %}
-        <span class="contact-sheet__label">{{ c.title }}</span>
-      </a>
-    </li>
-    {%- endfor %}
-  </ul>
+  <div class="hero__copy">
+    <p class="eyebrow">AI strategy · Systems design · Learning</p>
+    <p class="hero__identity">Jason Rosenblum, Ph.D.</p>
+    <h1 id="hero-heading">Building human capability in an AI-enabled world.</h1>
+    <p class="hero__lede">I help organizations and educational institutions develop AI literacy, design intelligent workflows, and integrate AI responsibly into learning and work.</p>
+    <p class="hero__support">My approach connects emerging technology with human judgment, evidence, and meaningful organizational outcomes.</p>
+    <div class="actions"><a class="button button--primary" href="{{ '/approach/' | relative_url }}">Explore my expertise</a><a class="button" href="{{ '/work/' | relative_url }}">View selected work</a></div>
+  </div>
+  <div class="hero__portrait">{% include portrait.html hero=true %}</div>
 </section>
-
-<section class="wrap home-narrative" aria-labelledby="narrative-heading">
-  <div class="measure">
-    <h2 id="narrative-heading">What this portfolio shows</h2>
-    <p>Everything here is something I built, most of it in the past year with AI tools as building partners: a grading assistant that drafts rubric feedback and shows its evidence, an exam pipeline that traces each question back to a lecture, a first-year AI literacy course whose schedule and rubrics come from one course model, a mindfulness app that combines touch, sound, and motion, and a tutorial that teaches researchers responsible AI use.</p>
-    <p>Each case says what I built, for whom, and how. Every case has screenshots. Where an app is public you can try it, and the grading assistant can be downloaded with a key. The <a href="{{ '/approach/' | relative_url }}">Approach</a> page connects the builds to my research on AI literacy, assessment, game-based learning, and how people adopt new technology.</p>
+<div class="credentials-band"><ul class="wrap credentials" aria-label="Professional background">
+  <li><strong>McCombs School of Business</strong><span>The University of Texas at Austin</span></li>
+  <li><strong>Co-Editor-in-Chief</strong><span><em>Artificial Intelligence in Education</em> · Emerald</span></li>
+  <li><strong>30+ years</strong><span>Technology-enabled learning and design</span></li>
+</ul></div>
+<section class="wrap section-space" aria-labelledby="pillars-heading">
+  <p class="eyebrow">Expertise</p><h2 id="pillars-heading">Connecting human capability<br class="desktop-break"> with intelligent systems.</h2>
+  <div class="pillar-grid">
+    <article class="pillar"><span class="pillar__number" aria-hidden="true">01 / PEOPLE</span><h3>AI literacy and workforce development</h3><p>Prepare people to use AI effectively, critically, and responsibly within their professional contexts.</p><a href="{{ '/approach/#ai-literacy-workforce' | relative_url }}">Develop AI capability <span aria-hidden="true">→</span></a></article>
+    <article class="pillar"><span class="pillar__number" aria-hidden="true">02 / SYSTEMS</span><h3>AI architecture and orchestration</h3><p>Design structured AI-enabled workflows connecting models, tools, data, and human decisions.</p><a href="{{ '/approach/#ai-architecture' | relative_url }}">Design intelligent workflows <span aria-hidden="true">→</span></a></article>
+    <article class="pillar"><span class="pillar__number" aria-hidden="true">03 / JUDGMENT</span><h3>AI evaluation and governance</h3><p>Evaluate AI outputs, manage risk, and maintain human accountability throughout adoption.</p><a href="{{ '/approach/#ai-evaluation' | relative_url }}">Support responsible adoption <span aria-hidden="true">→</span></a></article>
   </div>
 </section>
-
-<section class="wrap" aria-labelledby="selected-heading">
-  <h2 id="selected-heading">Selected work</h2>
-  <ul class="case-list">
-    {%- for c in cases %}
-    {% include case-row.html case=c %}
-    {%- endfor %}
-  </ul>
-  <p><a href="{{ '/work/' | relative_url }}">All work, including early AI builds and design work from 2008 to 2018</a></p>
+<section id="narrative-heading" class="work-band section-space" aria-labelledby="selected-heading"><div class="wrap">
+  <p class="eyebrow">Selected work</p><h2 id="selected-heading">From research to working systems.</h2>
+  <p class="section-intro">Projects spanning AI-enabled learning, workforce preparation, workflow orchestration, and assessment. Each connects a practical challenge with system design, human oversight, and documented evidence.</p>
+  <div class="project-grid">{% for c in cases %}{% if c.featured %}{% include featured-card.html case=c %}{% endif %}{% endfor %}</div>
+  <p class="section-link"><a href="{{ '/work/' | relative_url }}">Explore the complete portfolio <span aria-hidden="true">→</span></a></p>
+</div></section>
+<section class="wrap section-space" aria-labelledby="insights-heading">
+  <p class="eyebrow">Speaking &amp; insights</p><h2 id="insights-heading">Preparing people for AI-enabled work.</h2>
+  {% include insight-feature.html %}
+  <p class="section-link"><a href="{{ '/insights/' | relative_url }}">Speaking topics and selected publications <span aria-hidden="true">→</span></a></p>
 </section>
+<section class="closing-cta"><div class="wrap"><h2 id="consulting-heading">Preparing your organization<br class="desktop-break"> for AI-enabled work?</h2><p>I work with educational institutions, workforce development programs, and organizational teams to build AI capability, develop responsible workflows, and design meaningful learning experiences.</p><div class="actions"><a class="button button--primary" href="{{ '/contact/' | relative_url }}">Discuss a project</a><a href="{{ '/approach/#services-heading' | relative_url }}">View consulting services <span aria-hidden="true">→</span></a></div></div></section>

@@ -54,7 +54,13 @@ Dir[File.join(ROOT, "_case_studies/*.md")].sort.each do |path|
   err.("link_mode '#{d['link_mode']}' not one of #{modes.join(', ')}") unless modes.include?(d["link_mode"])
 
   shots = Array(d["screenshots"]).select { |s| s.is_a?(Hash) && s["src"].to_s != "" }
-  unless allow_placeholders
+  if d["publication_hold"]
+    err.("publication hold must use the plain page layout") unless d["layout"] == "page"
+    err.("publication hold cannot include screenshots") unless shots.empty?
+    err.("publication hold cannot be featured") if d["featured"]
+    err.("publication hold cannot include downloads") unless Array(d["downloads"]).empty?
+    err.("publication hold cannot include access links") unless (d["links"] || {}).values.all? { |v| v.nil? || v == "" || v == false }
+  elsif !allow_placeholders
     err.("needs 3 to 5 screenshots, has #{shots.size}") unless (3..5).cover?(shots.size)
   end
   shots.each_with_index do |s, i|

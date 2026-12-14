@@ -1,0 +1,11 @@
+{% assign c = include.case %}{% assign shot = c.screenshots | first %}
+<article class="project-card">
+  <a class="project-card__image" href="{{ c.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ shot.src | relative_url }}" alt="" width="640" height="400" loading="lazy"></a>
+  <div class="project-card__body">
+    <p class="eyebrow">{{ c.display_status | default: c.status }}</p>
+    <h3><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h3>
+    <p>{{ c.summary }}</p>
+    {% if c.capabilities %}<ul class="capability-tags">{% for tag in c.capabilities %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
+    <a class="project-card__link" href="{{ c.url | relative_url }}">Explore {{ c.short_title | default: c.title }} <span aria-hidden="true">→</span></a>
+  </div>
+</article>

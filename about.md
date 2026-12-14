@@ -1,13 +1,24 @@
 ---
 title: About
+summary: Jason Rosenblum bridges AI literacy, workforce development, and human-centered systems design at UT Austin and through independent advisory work.
 permalink: /about/
 ---
 
-I'm an Assistant Professor of Instruction in the McCombs School of Business's Information, Risk and Operations Management department at the University of Texas at Austin. From 2019 to 2025 I taught in Learning Technologies and coordinated the LEAD Certificate. I'm Co-Editor-in-Chief of *Artificial Intelligence in Education* (Emerald Publishing).
+<div class="about-intro">
+<div>
+<p>Jason Rosenblum, Ph.D., works at the intersection of artificial intelligence, learning, and human-centered systems design. As an Assistant Professor of Instruction in the Department of Information, Risk, and Operations Management at the McCombs School of Business at The University of Texas at Austin, he teaches information technology and artificial intelligence fundamentals.</p>
+<p>His work bridges AI literacy, workforce development, and the design of AI-enabled systems. Drawing on three decades of experience in technology-enabled learning, instructional design, and academic leadership, he connects AI capabilities with human judgment, organizational needs, and responsible implementation.</p>
+</div>
+{% include portrait.html %}
+</div>
+
+Rosenblum serves as Co-Editor-in-Chief of *Artificial Intelligence in Education*, published by Emerald. His scholarly and applied work examines how people develop critical understanding of emerging technologies and how AI-enabled workflows can support human expertise. From 2019 to 2025, he taught in Learning Technologies and coordinated the LEAD Certificate at UT Austin.
+
+His independent advisory work includes a multipage assessment for [FasTutor](https://www.fastutorai.com/) spanning learning and AI architectural dimensions. [Read the engagement summary]({{ '/work/#fastutor' | relative_url }}).
 
 <section class="consulting-panel" id="contact" aria-labelledby="contact-heading">
   <h2 id="contact-heading">Contact &amp; consulting</h2>
-  <p>Interested in developing AI literacy across your workforce, supporting educators, or designing an AI-enabled learning experience? Let’s discuss your goals, audience, and context.</p>
+  <p>Interested in developing AI literacy across your workforce, designing AI-enabled workflows, supporting educators, or evaluating an AI system? Let’s discuss your goals, audience, and context.</p>
   <p><a class="button button--primary" href="{{ "/contact/" | relative_url }}">Discuss a project</a></p>
   <p>Email <a href="mailto:{{ site.consulting_email }}">{{ site.consulting_email }}</a> or connect on <a href="https://www.linkedin.com/in/jasonrosenblumphd">LinkedIn</a>.</p>
   <a href="{{ '/approach/' | relative_url }}#services-heading">Explore how we can work together →</a>

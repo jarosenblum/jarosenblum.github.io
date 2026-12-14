@@ -1,4 +1,9 @@
 ---
+category: AI literacy and workforce readiness
+display_status: Course implementation
+capabilities: [AI literacy, Curriculum design]
+consulting_service: Learning and assessment design
+featured: false
 consulting_title: "Building AI literacy into your curriculum?"
 consulting_body: "I help teams connect AI literacy goals with learning activities, assessment, and clear expectations for student AI use."
 title: "UGS 302: Generative AI Literacy"
@@ -25,7 +30,7 @@ relevant_to: ["Building with AI", "Turning strategy into learning sequences", "C
 requirements: [R1, R2, R4, R8, R9, R3, R10]
 aied_strands: [ai-literacy]
 why_learning: "Students learn AI literacy by doing what the course is about: writing with AI and documenting how they did it. The prompt journal makes that process visible to them and to me, which is where the conversation about judgment starts."
-order: 1
+order: 6
 placeholder: false
 ---
 

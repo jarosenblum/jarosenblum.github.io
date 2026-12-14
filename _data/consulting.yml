@@ -1,24 +1,40 @@
-- title: AI literacy and workforce development
-  need: Help employees and teams use AI with informed judgment.
-  support: Workshops and learning programs connect AI fundamentals to role-specific tasks, verification practices, and decisions about when human expertise is essential. The aim is to build capability people can apply as their work changes.
+- id: ai-literacy-workforce
+  title: AI literacy and workforce development
+  need: Prepare people to apply AI with informed judgment.
+  support: Role-specific professional learning connects AI capabilities with practical tasks, verification, and decisions that require human expertise.
+  deliverables: [Needs assessment, Role-specific workshops, Capability frameworks, Readiness assessment]
   example: AI, Orchestration and the Value Chain
   url: /work/irom-ai-workforce-course/
   contact_label: Discuss workforce AI literacy
-- title: Educator development
+- id: ai-architecture
+  title: AI architecture and workflow design
+  need: Connect models, tools, data, and human decisions around meaningful work.
+  support: Assess feasibility, map processes, and design prototypes with clear review points and operational constraints.
+  deliverables: [Feasibility assessment, Process and architecture mapping, Workflow prototype, Human review strategy]
+  example: MIS 302F Assessment Engine
+  url: /work/mis302f-assessment-engine/
+  contact_label: Discuss AI workflow design
+- id: ai-evaluation
+  title: AI evaluation and responsible adoption
+  need: Establish evidence for AI quality and keep accountability visible.
+  support: Evaluate outputs and adoption choices through practical review frameworks that connect technical behavior with human needs.
+  deliverables: [Evaluation plans, Output quality assessment, Review frameworks, Governance training]
+  example: AI Literacy Evaluator
+  url: /work/ai-literacy-evaluator/
+  contact_label: Discuss AI evaluation
+- id: learning-design
+  title: Learning and assessment design
+  need: Design learning that develops critical inquiry and independent judgment.
+  support: Connect curriculum, instructional systems, and assessment to what learners need to understand and do in educational and professional settings.
+  deliverables: [Curriculum design, Assessment workflows, Learning activities, Technology evaluation]
+  example: SQL Coach
+  url: /work/sql-coach/
+  contact_label: Discuss learning and assessment design
+- id: educator-development
+  title: Educator development
   need: Help educators make informed decisions about AI in teaching.
-  support: Workshops and coaching connect AI use to educational philosophy, instructional goals, and student needs, with opportunities to apply, examine, and refine practice.
-  example: StatWiseAI professional learning tutorial
+  support: Professional learning connects AI use to educational philosophy, instructional goals, and learner needs, with opportunities to apply, examine, and refine practice.
+  deliverables: [Faculty workshops, Coaching, Professional learning design]
+  example: StatWiseAI researcher learning support
   url: /work/statwiseai/
   contact_label: Discuss educator development
-- title: Learning and assessment design
-  need: Design learning that develops critical inquiry and independent judgment.
-  support: I help create courses, professional learning, activities, and assessments that build AI literacy and make learning visible—in educational and workplace settings.
-  example: UGS 302 Generative AI Literacy
-  url: /work/ugs-302-course-system/
-  contact_label: Discuss learning and assessment design
-- title: AI integration and evaluation
-  need: Connect AI tools to practical workflows and meaningful outcomes.
-  support: I help teams identify appropriate uses, design workflows with human review, and establish ways to evaluate quality, effort, and effects on learning and work.
-  example: MIS 302F assessment pipeline
-  url: /work/mis302f-assessment-engine/
-  contact_label: Discuss AI integration and evaluation

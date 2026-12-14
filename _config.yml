@@ -1,13 +1,14 @@
 # Site configuration — user site, served from the main branch root (D1, D2).
 title: Jason Rosenblum
-description: AI literacy, workforce development, and learning design consulting
+description: Human-centered AI strategy, systems design, and education
 # Link previews (see _layouts/default.html)
 social_image: "/assets/social-card.png"
-social_image_alt: "Jason Rosenblum, AI and education portfolio: I design learning experiences and build the AI tools behind them, for instructors, researchers, and students. Three screenshots from the work."
-social_description: "I help educational institutions and organizations build AI literacy, develop their people, and integrate AI into teaching and work."
+social_image_alt: "Jason Rosenblum, Ph.D. — Human-centered AI strategy, systems design, and learning."
+social_description: "I help organizations develop AI literacy, design intelligent workflows, and integrate AI responsibly into learning and work."
 url: "https://jarosenblum.github.io"
 baseurl: ""
 lang: en
+timezone: America/Chicago
 # Address used by "Request a key" buttons (owner-confirmed 2026-10-28).
 contact_email: "jarosenblum@gmail.com"
 consulting_email: "jason@jasonrosenblum.com"
@@ -37,8 +38,11 @@ defaults:
       layout: page
 
 exclude:
+  - assets/snapshots/statwiseai/
   - README.md
+  - REDESIGN_CHANGELOG.md
   - scripts/
+  - docs/
   - Gemfile
   - Gemfile.lock
   - _case_studies/_TEMPLATE.md
