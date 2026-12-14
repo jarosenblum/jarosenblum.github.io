@@ -6,6 +6,8 @@ layout: default
   <header class="case-head wrap">
     <p class="case-head__back"><a href="{{ '/work/' | relative_url }}">All work</a></p>
     <h1>{{ c.title }}</h1>
+    {% if c.original_name %}<p>Original project: {{ c.original_name }}</p>{% endif %}
+    <ul class="capability-tags"><li>{{ c.display_status | default: c.status }}</li>{% for tag in c.capabilities %}<li>{{ tag }}</li>{% endfor %}</ul>
     <p class="case-head__summary">{{ c.summary | default: "[P3: one-line summary — what it is and who it is for]" }}</p>
     {%- if c.caveat and c.caveat != "" %}
     <aside class="caveat" aria-label="Before you try it">
@@ -78,7 +80,7 @@ layout: default
       <section class="consulting-panel consulting-panel--case" aria-labelledby="case-consulting-heading">
         <h2 id="case-consulting-heading">{{ c.consulting_title }}</h2>
         <p>{{ c.consulting_body }}</p>
-        <a href="{{ '/contact/' | relative_url }}">Discuss your project →</a>
+        <a href="{{ '/contact/' | relative_url }}?service={{ c.consulting_service | uri_escape }}">Discuss your project →</a>
       </section>
       {% endif %}
     </div>
