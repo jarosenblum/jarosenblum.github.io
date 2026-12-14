@@ -39,6 +39,7 @@ defaults:
 
 exclude:
   - README.md
+  - REDESIGN_CHANGELOG.md
   - scripts/
   - docs/
   - Gemfile
